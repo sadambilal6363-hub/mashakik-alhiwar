@@ -1,16 +1,209 @@
 [
-{"id":"lamb","name":"مشاكيك لحم","en":"Lamb mishkak","category":"grill","price":null},
-{"id":"chicken","name":"مشاكيك دجاج","en":"Chicken mishkak","category":"grill","price":null},
-{"id":"shrimp","name":"مشاكيك روبيان","en":"Shrimp mishkak","category":"grill","price":null},
-{"id":"halloumi","name":"مشاكيك جبن","en":"Cheese mishkak","category":"grill","price":null},
-{"id":"kofta","name":"كفتة","en":"Kofta","category":"grill","price":null},
-{"id":"ribs","name":"ريش لحم","en":"Lamb chops","category":"grill","price":null},
-{"id":"sausages","name":"مشاكيك نقانق","en":"Sausage skewers","category":"grill","price":null},
-{"id":"burger","name":"برجر","en":"Burger","category":"sandwiches","price":null},
-{"id":"sandwich","name":"سندويشات","en":"Sandwiches","category":"sandwiches","price":null},
-{"id":"fries","name":"بطاطس مقلية","en":"French fries","category":"sides","price":null},
-{"id":"spiral","name":"بطاطس حلزونية","en":"Spiral potatoes","category":"sides","price":null},
-{"id":"popcorn","name":"فشار","en":"Popcorn","category":"sides","price":null},
-{"id":"corn","name":"ذرة حلوة","en":"Sweet corn","category":"sides","price":null},
-{"id":"hibiscus","name":"عصير الكركديه","en":"Hibiscus drink","category":"drinks","price":null}
+  {
+    "id": "lamb",
+    "name": "مشاكيك لحم",
+    "en": "Lamb mishkak",
+    "category": "grill",
+    "price": 5,
+    "image": "lamb",
+    "description": ""
+  },
+  {
+    "id": "chicken",
+    "name": "مشاكيك دجاج",
+    "en": "Chicken mishkak",
+    "category": "grill",
+    "price": 5,
+    "image": "chicken",
+    "description": ""
+  },
+  {
+    "id": "shrimp",
+    "name": "مشاكيك روبيان",
+    "en": "Shrimp mishkak",
+    "category": "grill",
+    "price": 5,
+    "image": "shrimp",
+    "description": ""
+  },
+  {
+    "id": "halloumi",
+    "name": "مشاكيك جبن",
+    "en": "Cheese mishkak",
+    "category": "grill",
+    "price": 5,
+    "image": "halloumi",
+    "description": ""
+  },
+  {
+    "id": "kofta",
+    "name": "كفتة",
+    "en": "Kofta",
+    "category": "grill",
+    "price": null,
+    "image": "kofta",
+    "description": ""
+  },
+  {
+    "id": "ribs",
+    "name": "ريش لحم",
+    "en": "Lamb chops",
+    "category": "grill",
+    "price": null,
+    "image": "ribs",
+    "description": ""
+  },
+  {
+    "id": "sausages",
+    "name": "مشاكيك نقانق",
+    "en": "Sausage skewers",
+    "category": "grill",
+    "price": 5,
+    "image": "sausages",
+    "description": ""
+  },
+  {
+    "id": "burger",
+    "name": "برجر سوبر",
+    "en": "Super burger",
+    "category": "sandwiches",
+    "price": 25,
+    "image": "burger",
+    "description": ""
+  },
+  {
+    "id": "sandwich",
+    "name": "سندويشات",
+    "en": "Sandwiches",
+    "category": "sandwiches",
+    "price": null,
+    "image": "sandwich",
+    "description": ""
+  },
+  {
+    "id": "fries",
+    "name": "بطاطس مقلية",
+    "en": "French fries",
+    "category": "sides",
+    "price": null,
+    "image": "fries",
+    "description": ""
+  },
+  {
+    "id": "spiral",
+    "name": "بطاطس حلزونية",
+    "en": "Spiral potatoes",
+    "category": "sides",
+    "price": null,
+    "image": "spiral",
+    "description": ""
+  },
+  {
+    "id": "popcorn",
+    "name": "فشار",
+    "en": "Popcorn",
+    "category": "sides",
+    "price": null,
+    "image": "popcorn",
+    "description": ""
+  },
+  {
+    "id": "corn",
+    "name": "ذرة حلوة",
+    "en": "Sweet corn",
+    "category": "sides",
+    "price": null,
+    "image": "corn",
+    "description": ""
+  },
+  {
+    "id": "hibiscus",
+    "name": "عصير الكركديه",
+    "en": "Hibiscus drink",
+    "category": "drinks",
+    "price": null,
+    "image": "hibiscus",
+    "description": ""
+  },
+  {
+    "id": "mixed-regular",
+    "name": "صحن مشكل",
+    "en": "Mixed grill — Regular plate",
+    "category": "platters",
+    "price": 30,
+    "image": "lamb",
+    "description": ""
+  },
+  {
+    "id": "mixed-medium",
+    "name": "صحن متوسط مشكل",
+    "en": "Mixed grill — Medium plate",
+    "category": "platters",
+    "price": 40,
+    "image": "lamb",
+    "description": ""
+  },
+  {
+    "id": "mixed-large",
+    "name": "صحن كبير مشكل",
+    "en": "Mixed grill — Large plate",
+    "category": "platters",
+    "price": 80,
+    "image": "lamb",
+    "description": ""
+  },
+  {
+    "id": "mixed-raw",
+    "name": "صحن كبير بدون شوي مشكل",
+    "en": "Mixed grill — Large ungrilled plate",
+    "category": "platters",
+    "price": 70,
+    "image": "lamb",
+    "description": ""
+  },
+  {
+    "id": "ribs-regular",
+    "name": "صحن ريش",
+    "en": "Lamb chops — Regular plate",
+    "category": "platters",
+    "price": 30,
+    "image": "ribs",
+    "description": ""
+  },
+  {
+    "id": "ribs-medium",
+    "name": "صحن متوسط ريش",
+    "en": "Lamb chops — Medium plate",
+    "category": "platters",
+    "price": 40,
+    "image": "ribs",
+    "description": ""
+  },
+  {
+    "id": "ribs-large",
+    "name": "صحن كبير ريش",
+    "en": "Lamb chops — Large plate",
+    "category": "platters",
+    "price": 80,
+    "image": "ribs",
+    "description": ""
+  },
+  {
+    "id": "ribs-raw",
+    "name": "صحن كبير بدون شوي ريش",
+    "en": "Lamb chops — Large ungrilled plate",
+    "category": "platters",
+    "price": 70,
+    "image": "ribs",
+    "description": ""
+  },
+  {
+    "id": "burger-box",
+    "name": "بوكس برجر بدون شوي",
+    "en": "Ungrilled burger box",
+    "category": "platters",
+    "price": 200,
+    "image": "burger",
+    "description": "10 حبات مع خبز وجبن وخضار وصوص"
+  }
 ]
