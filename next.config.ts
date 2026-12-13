@@ -6,7 +6,7 @@ if (process.env.LAUNCH_MODE === 'true') {
 }
 
 const config: NextConfig = {
-  output: 'standalone',
+  output: 'export',
   trailingSlash: true,
   images: { unoptimized: true },
   poweredByHeader: false,
