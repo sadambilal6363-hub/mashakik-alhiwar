@@ -1,14 +1,10 @@
+import type { MetadataRoute } from "next";
 
-import type { MetadataRoute } from 'next'
+export const dynamic = "force-static";
 
-const robots: MetadataRoute.Robots = {
-  rules: {
-    userAgent: '*',
-    allow: '/',
-  },
-  sitemap: 'https://mashakeekalhuwar.com/sitemap.xml',
-}
-
-export default function getRobots() {
-  return robots
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: "https://mashakeekalhuwar.com/sitemap.xml",
+  };
 }
