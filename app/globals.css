@@ -22,3 +22,4 @@
   .mobile-dock .dock-directions{background:#d81b60;}
   .mobile-dock .dock-qr{background:#76263a;font-family:RestaurantArabic,Tahoma,Arial,sans-serif;}
 }
+.price.priced{font-size:19px;font-weight:800;color:var(--ink);background:#e8e4d4;padding:6px 12px;border-radius:8px}.dish-description{font-family:RestaurantArabic,Tahoma,sans-serif!important;line-height:1.6!important}.food-card{min-width:0}.food-info{align-items:flex-start}@media(max-width:700px){.menu-section .food-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.menu-section .food-info{display:block}.menu-section .food-info h3{font-size:17px}.menu-section .food-info p{font-size:11px}.menu-section .price{display:inline-block;margin-top:8px}.menu-section .card-order{width:42px;height:42px;left:8px;bottom:8px}.menu-section .food-photo{aspect-ratio:1}}
