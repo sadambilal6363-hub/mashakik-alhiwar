@@ -1,7 +1,7 @@
-
 import type { Metadata, Viewport } from 'next';
-import { Header, Footer } from '../components/ui';
-import { origin, launched, restaurant } from '../lib/site';
+import { Header } from '../components/Header';
+import { Footer } from '../components/Footer';
+import { origin, restaurant } from '../lib/site';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -44,11 +44,7 @@ export const viewport: Viewport = {
   themeColor: '#20241c',
 };
 
-export default function Layout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function Layout({ children }: { children: React.ReactNode }) {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Restaurant',
