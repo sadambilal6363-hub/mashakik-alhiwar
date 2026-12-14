@@ -40,7 +40,7 @@
     "name": "كفتة",
     "en": "Kofta",
     "category": "grill",
-    "price": null,
+    "price": 5,
     "image": "kofta",
     "description": ""
   },
@@ -49,7 +49,7 @@
     "name": "ريش لحم",
     "en": "Lamb chops",
     "category": "grill",
-    "price": null,
+    "price": 5,
     "image": "ribs",
     "description": ""
   },
@@ -76,7 +76,7 @@
     "name": "سندويشات",
     "en": "Sandwiches",
     "category": "sandwiches",
-    "price": null,
+    "price": 10,
     "image": "sandwich",
     "description": ""
   },
@@ -85,7 +85,7 @@
     "name": "بطاطس مقلية",
     "en": "French fries",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "fries",
     "description": ""
   },
@@ -94,7 +94,7 @@
     "name": "بطاطس حلزونية",
     "en": "Spiral potatoes",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "spiral",
     "description": ""
   },
@@ -103,7 +103,7 @@
     "name": "فشار",
     "en": "Popcorn",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "popcorn",
     "description": ""
   },
@@ -112,7 +112,7 @@
     "name": "ذرة حلوة",
     "en": "Sweet corn",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "corn",
     "description": ""
   },
@@ -121,7 +121,7 @@
     "name": "عصير الكركديه",
     "en": "Hibiscus drink",
     "category": "drinks",
-    "price": null,
+    "price": 10,
     "image": "hibiscus",
     "description": ""
   },
