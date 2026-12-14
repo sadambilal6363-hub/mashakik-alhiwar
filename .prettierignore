@@ -1,0 +1,9 @@
+out/
+.next/
+node_modules/
+public/
+package-lock.json
+*.md
+.openai/
+next-env.d.ts
+tsconfig.json
