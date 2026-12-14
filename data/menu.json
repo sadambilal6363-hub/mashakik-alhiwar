@@ -85,7 +85,7 @@
     "name": "بطاطس مقلية",
     "en": "French fries",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "fries",
     "description": ""
   },
@@ -94,7 +94,7 @@
     "name": "بطاطس حلزونية",
     "en": "Spiral potatoes",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "spiral",
     "description": ""
   },
@@ -112,7 +112,7 @@
     "name": "ذرة حلوة",
     "en": "Sweet corn",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "corn",
     "description": ""
   },
@@ -121,7 +121,7 @@
     "name": "عصير الكركديه",
     "en": "Hibiscus drink",
     "category": "drinks",
-    "price": null,
+    "price": 10,
     "image": "hibiscus",
     "description": ""
   },
