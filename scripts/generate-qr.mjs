@@ -1,6 +1,6 @@
 import QRCode from 'qrcode';
 import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
-const raw=process.env.NEXT_PUBLIC_SITE_URL;
+const raw=process.env.NEXT_PUBLIC_SITE_URL||JSON.parse(readFileSync(new URL('../data/restaurant.json',import.meta.url))).siteUrl;
 if(!raw)throw new Error('حدّد الدومين النهائي NEXT_PUBLIC_SITE_URL قبل إنشاء الرمز الدائم.');
 const url=new URL(raw);
 if(url.protocol!=='https:'||url.hostname.endsWith('chatgpt.site')||url.pathname!=='/'||url.search||url.hash)throw new Error('استخدم أصل دومين المطعم النهائي العام، دون مسار.');
