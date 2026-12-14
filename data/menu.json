@@ -40,7 +40,7 @@
     "name": "كفتة",
     "en": "Kofta",
     "category": "grill",
-    "price": null,
+    "price": 5,
     "image": "kofta",
     "description": ""
   },
@@ -49,7 +49,7 @@
     "name": "ريش لحم",
     "en": "Lamb chops",
     "category": "grill",
-    "price": null,
+    "price": 5,
     "image": "ribs",
     "description": ""
   },
@@ -76,7 +76,7 @@
     "name": "سندويشات",
     "en": "Sandwiches",
     "category": "sandwiches",
-    "price": null,
+    "price": 10,
     "image": "sandwich",
     "description": ""
   },
@@ -103,7 +103,7 @@
     "name": "فشار",
     "en": "Popcorn",
     "category": "sides",
-    "price": null,
+    "price": 10,
     "image": "popcorn",
     "description": ""
   },
